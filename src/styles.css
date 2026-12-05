@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Barlow Condensed', system-ui, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --color-midnight: #07111F;
+  --color-deep-navy: #0B1729;
+  --color-panel-navy: #12213A;
+  --color-steel-blue: #203653;
+  --color-electric-blue: #1769D2;
+  --color-bright-red: #E50926;
+  --color-muted-grey: #AAB5C6;
+  --color-success-green: #22A45A;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #07111F;
+    color: #FFFFFF;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #07111F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #203653;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2F4F78;
+}
